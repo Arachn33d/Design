@@ -1,11 +1,17 @@
 # Bastion of Hate — Telegram Sticker Pack
 
-> An original Telegram sticker pack featuring a recurring masked character, expressive reactions, fantasy-inspired personas, technology references, and everyday situations.
+<p align="center">
+  <img src="preview/logo.png" width="220" alt="Bastion of Hate logo">
+</p>
 
-**Project type:** Digital illustration · Character design · Telegram stickers  
-**Language:** Russian and English  
-**Platform:** Telegram  
-**Sticker pack:** [Open Bastion of Hate on Telegram](https://t.me/addstickers/Bastion_of_hate)
+<p align="center">
+  <strong>An original Telegram sticker pack</strong><br>
+  Character Design · Digital Illustration · AI-Assisted Creation
+</p>
+
+<p align="center">
+  <a href="https://t.me/addstickers/Bastion_of_hate">Open sticker pack on Telegram</a>
+</p>
 
 ---
 
@@ -13,29 +19,32 @@
 
 Bastion of Hate is an original Telegram sticker pack built around a recurring illustrated character: a brown-haired, bearded man wearing a black face mask and dark clothing.
 
-The pack combines expressive reactions and humorous situations with references to technology, Linux, gaming, fantasy, and everyday life. The character appears in a range of roles and moods while retaining a recognizable visual identity.
+The collection combines expressive reactions and humorous situations with references to technology, Linux, gaming, fantasy, and everyday life. The character appears in different roles and moods while retaining a recognizable visual identity.
 
 The project was developed with the assistance of ChatGPT as part of an iterative image-creation process.
 
-## Project preview
+## Sticker Collection
 
-<!-- Add the approved project logo here when it is ready. -->
-<!-- Example: ![Bastion of Hate logo](preview/logo.png) -->
+The gallery below presents selected original stickers from the collection.
 
-## Sticker collection
+<p align="center">
+  <img src="stickers/angel.png" width="110" alt="Angel">
+  <img src="stickers/anger.png" width="110" alt="Anger">
+  <img src="stickers/coffee.png" width="110" alt="Coffee">
+  <img src="stickers/celebrate.png" width="110" alt="Celebrate">
+  <img src="stickers/druid.png" width="110" alt="Druid">
+  <img src="stickers/kali.png" width="110" alt="Kali">
+  <img src="stickers/linux.png" width="110" alt="Linux">
+  <img src="stickers/necromancer.png" width="110" alt="Necromancer">
+  <img src="stickers/ninja.png" width="110" alt="Ninja">
+  <img src="stickers/rain.png" width="110" alt="Rain">
+  <img src="stickers/server.png" width="110" alt="Server">
+  <img src="stickers/smile.png" width="110" alt="Smile">
+</p>
 
-The original sticker files are stored in the [`stickers/`](stickers/) directory.
+The complete collection is available in the [`stickers/`](stickers/) directory.
 
-The collection includes, among other themes:
-
-- Character reactions and emotions
-- Everyday situations and humour
-- Technology and Linux references
-- Fantasy, gaming, and role-inspired characters
-
-Individual sticker artwork is presented as created. This repository is a portfolio showcase and is not intended to replace the Telegram sticker pack.
-
-## Creative process
+## Creative Process
 
 The sticker pack was developed through a collaborative workflow involving:
 
@@ -48,7 +57,7 @@ The sticker pack was developed through a collaborative workflow involving:
 
 - **Telegram sticker pack:** https://t.me/addstickers/Bastion_of_hate
 
-## Repository structure
+## Repository Structure
 
 ```text
 Bastion-of-Hate/
@@ -57,15 +66,4 @@ Bastion-of-Hate/
 │   └── logo.png
 └── stickers/
     ├── angel.png
-    ├── blood_cry.png
-    ├── celebrate.png
-    └── ...
-
-```
-
-## Notes
-
-- The files in `stickers/` should be the original finished sticker images, not screenshots or contact-sheet crops.
-- Keep the original artwork unchanged when adding it to the repository.
-- Use clear, consistent file names. English names with Latin characters are recommended for convenient links and cross-platform use.
-- Add only assets that you have the right to publish.
+   
