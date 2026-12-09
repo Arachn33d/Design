@@ -1,7 +1,7 @@
 # Bastion of Hate — Telegram Sticker Pack
 
 <p align="center">
-  <img src="preview/logo.png" width="220" alt="Bastion of Hate logo">
+  <img src="preview/logo.png" width="500" alt="Bastion of Hate logo">
 </p>
 
 <p align="center">
