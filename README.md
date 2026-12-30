@@ -1,3 +1,6 @@
+![Arachn33d Design — Creative Workshop](https://raw.githubusercontent.com/Arachn33d/Arachn33d/main/assets/design-header.png)
+
+
 <h1 align="center">Design</h1>
 
 <p align="center"><strong>Visual Design · Digital Illustration · Creative Projects</strong> </p>
@@ -111,7 +114,7 @@ Projects are organised into dedicated directories. Each project page contains it
 ---
 
 <p align="center">
-&#x20; <strong>Design is part of the <a href="[https://github.com/Arachn33d](https://github.com/Arachn33d)">Arachn33d</a> professional portfolio.</strong><br>
-&#x20; Дизайн — часть профессионального портфолио <a href="[https://github.com/Arachn33d](https://github.com/Arachn33d)">Arachn33d</a>.
+&#x20; <strong>Design is part of the <a href="https://github.com/Arachn33d">Arachn33d</a> professional portfolio.</strong><br>
+&#x20; Дизайн — часть профессионального портфолио <a href="https://github.com/Arachn33d">Arachn33d</a>.
 </p>
 
